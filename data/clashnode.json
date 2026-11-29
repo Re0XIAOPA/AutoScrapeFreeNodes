@@ -3,12 +3,12 @@
   "siteName": "clashnode",
   "description": "Clash Node 免费节点（文章页订阅链接）",
   "strategy": "article",
-  "scrapedAt": "2026-11-29T13:38:10.601Z",
+  "scrapedAt": "2026-11-29T22:45:32.408Z",
   "articles": [
     {
       "url": "https://clashnode.github.io/free-nodes/2026-11-18-free-node-subscribe.htm",
       "title": "11月18日更新19.6M/S，2026年最新高速Shadowrocket节点/SSR节点/Clash节点/Singbox节点/V2ray节点/Trojan节点订阅链接免费节点地址分享 - Clash Node免费节点站",
-      "scrapedAt": "2026-11-29T13:38:11.084Z",
+      "scrapedAt": "2026-11-29T22:45:32.681Z",
       "subscriptionCount": 9,
       "subscriptions": [
         {
@@ -16,97 +16,97 @@
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 126,
+          "latencyMs": 103,
           "bytes": 113512,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.047Z"
+          "checkedAt": "2026-11-29T22:45:33.593Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/1-20261118.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 134,
+          "latencyMs": 78,
           "bytes": 76580,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.049Z"
+          "checkedAt": "2026-11-29T22:45:33.595Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/2-20261118.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 161,
+          "latencyMs": 112,
           "bytes": 469178,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.051Z"
+          "checkedAt": "2026-11-29T22:45:33.596Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/4-20261118.yaml",
           "type": "Clash",
           "online": false,
           "httpStatus": 200,
-          "latencyMs": 115,
+          "latencyMs": 131,
           "bytes": 16,
           "note": "源站错误页（error code: 525）",
-          "checkedAt": "2026-11-29T13:38:12.052Z"
+          "checkedAt": "2026-11-29T22:45:33.597Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/1-20261118.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 122,
+          "latencyMs": 94,
           "bytes": 55060,
           "note": "base64 节点列表",
-          "checkedAt": "2026-11-29T13:38:12.054Z"
+          "checkedAt": "2026-11-29T22:45:33.598Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/2-20261118.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 131,
+          "latencyMs": 86,
           "bytes": 111328,
           "note": "base64 节点列表",
-          "checkedAt": "2026-11-29T13:38:12.056Z"
+          "checkedAt": "2026-11-29T22:45:33.599Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/3-20261118.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 99,
+          "latencyMs": 118,
           "bytes": 6540,
           "note": "base64 节点列表",
-          "checkedAt": "2026-11-29T13:38:12.169Z"
+          "checkedAt": "2026-11-29T22:45:33.673Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/4-20261118.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 120,
+          "latencyMs": 102,
           "bytes": 440,
           "note": "base64 节点列表",
-          "checkedAt": "2026-11-29T13:38:12.173Z"
+          "checkedAt": "2026-11-29T22:45:33.687Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/20261118.json",
           "type": "Sing-Box",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 103,
+          "latencyMs": 69,
           "bytes": 40878,
           "note": "sing-box/JSON 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.177Z"
+          "checkedAt": "2026-11-29T22:45:33.693Z"
         }
       ]
     },
     {
       "url": "https://clashnode.github.io/free-nodes/free-subscribe-node-2026-11-15.htm",
       "title": "11月15日更新19.5M/S，2026年最新高速Clash节点/SSR节点/V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点订阅链接免费节点地址分享 - Clash Node免费节点站",
-      "scrapedAt": "2026-11-29T13:38:11.198Z",
+      "scrapedAt": "2026-11-29T22:45:32.826Z",
       "subscriptionCount": 6,
       "subscriptions": [
         {
@@ -114,67 +114,67 @@
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 103,
+          "latencyMs": 105,
           "bytes": 97354,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.183Z"
+          "checkedAt": "2026-11-29T22:45:33.696Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/1-20261115.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 100,
+          "latencyMs": 111,
           "bytes": 76072,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.188Z"
+          "checkedAt": "2026-11-29T22:45:33.709Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/4-20261115.yaml",
           "type": "Clash",
           "online": false,
           "httpStatus": 200,
-          "latencyMs": 103,
+          "latencyMs": 100,
           "bytes": 16,
           "note": "源站错误页（error code: 525）",
-          "checkedAt": "2026-11-29T13:38:12.212Z"
+          "checkedAt": "2026-11-29T22:45:33.729Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/0-20261115.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 110,
+          "latencyMs": 75,
           "bytes": 38416,
           "note": "明文节点列表",
-          "checkedAt": "2026-11-29T13:38:12.268Z"
+          "checkedAt": "2026-11-29T22:45:33.762Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/1-20261115.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 101,
+          "latencyMs": 115,
           "bytes": 43036,
           "note": "base64 节点列表",
-          "checkedAt": "2026-11-29T13:38:12.281Z"
+          "checkedAt": "2026-11-29T22:45:33.790Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/20261115.json",
           "type": "Sing-Box",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 119,
+          "latencyMs": 67,
           "bytes": 23406,
           "note": "sing-box/JSON 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.286Z"
+          "checkedAt": "2026-11-29T22:45:33.791Z"
         }
       ]
     },
     {
       "url": "https://clashnode.github.io/free-nodes/2026-11-6-free-shadowrocket-node.htm",
       "title": "11月6日更新19.6M/S，2025年最新高速Singbox节点/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点/SSR节点订阅链接免费节点地址分享 - Clash Node免费节点站",
-      "scrapedAt": "2026-11-29T13:38:11.317Z",
+      "scrapedAt": "2026-11-29T22:45:32.936Z",
       "subscriptionCount": 8,
       "subscriptions": [
         {
@@ -182,20 +182,20 @@
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 128,
+          "latencyMs": 109,
           "bytes": 313861,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.288Z"
+          "checkedAt": "2026-11-29T22:45:33.801Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/2-20261106.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 148,
+          "latencyMs": 161,
           "bytes": 1251434,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.294Z"
+          "checkedAt": "2026-11-29T22:45:33.820Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/3-20261106.yaml",
@@ -205,57 +205,57 @@
           "latencyMs": 111,
           "bytes": 9255,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-11-29T13:38:12.315Z"
+          "checkedAt": "2026-11-29T22:45:33.829Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/0-20261106.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 116,
+          "latencyMs": 79,
           "bytes": 129975,
           "note": "明文节点列表",
-          "checkedAt": "2026-11-29T13:38:12.379Z"
+          "checkedAt": "2026-11-29T22:45:33.837Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/1-20261106.txt",
           "type": "V2ray",
           "online": false,
           "httpStatus": 200,
-          "latencyMs": 94,
+          "latencyMs": 82,
           "bytes": 3017,
           "note": "返回的是网页而非订阅内容",
-          "checkedAt": "2026-11-29T13:38:12.382Z"
+          "checkedAt": "2026-11-29T22:45:33.859Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/2-20261106.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 125,
+          "latencyMs": 180,
           "bytes": 457176,
           "note": "base64 节点列表",
-          "checkedAt": "2026-11-29T13:38:12.405Z"
+          "checkedAt": "2026-11-29T22:45:33.905Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/3-20261106.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 102,
+          "latencyMs": 121,
           "bytes": 5304,
           "note": "base64 节点列表",
-          "checkedAt": "2026-11-29T13:38:12.418Z"
+          "checkedAt": "2026-11-29T22:45:33.911Z"
         },
         {
           "url": "https://clashnode.github.io/uploads/2026/11/20261106.json",
           "type": "Sing-Box",
           "online": false,
           "httpStatus": 200,
-          "latencyMs": 114,
+          "latencyMs": 79,
           "bytes": 3017,
           "note": "返回的是网页而非订阅内容",
-          "checkedAt": "2026-11-29T13:38:12.426Z"
+          "checkedAt": "2026-11-29T22:45:33.916Z"
         }
       ]
     }
@@ -266,7 +266,7 @@
     "online": 19,
     "offline": 4,
     "ratio": 0.826,
-    "avgLatencyMs": 119,
-    "checkedAt": "2026-11-29T13:38:14.020Z"
+    "avgLatencyMs": 105,
+    "checkedAt": "2026-11-29T22:45:35.003Z"
   }
 }
