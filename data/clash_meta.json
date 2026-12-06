@@ -3,12 +3,12 @@
   "siteName": "clash-meta",
   "description": "Clash Meta 免费节点（文章页订阅链接）",
   "strategy": "article",
-  "scrapedAt": "2026-12-05T22:45:43.932Z",
+  "scrapedAt": "2026-12-06T13:46:52.896Z",
   "articles": [
     {
       "url": "https://clash-meta.github.io/free-nodes/2026-12-4-free-clash-meta-node.htm",
       "title": "12月4日 | Clash Meta每天更新20.7M/S免费节点订阅链接地址 - Clash Meta免费节点订阅站",
-      "scrapedAt": "2026-12-05T22:45:44.185Z",
+      "scrapedAt": "2026-12-06T13:46:53.009Z",
       "subscriptionCount": 6,
       "subscriptions": [
         {
@@ -16,67 +16,67 @@
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 654,
+          "latencyMs": 46,
           "bytes": 130397,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.032Z"
+          "checkedAt": "2026-12-06T13:46:53.402Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/2-20261204.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 127,
+          "latencyMs": 52,
           "bytes": 264230,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.037Z"
+          "checkedAt": "2026-12-06T13:46:53.409Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/4-20261204.yaml",
           "type": "Clash",
           "online": false,
           "httpStatus": 200,
-          "latencyMs": 259,
+          "latencyMs": 52,
           "bytes": 16,
           "note": "源站错误页（error code: 525）",
-          "checkedAt": "2026-12-05T22:45:46.064Z"
+          "checkedAt": "2026-12-06T13:46:53.424Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/3-20261204.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 654,
+          "latencyMs": 34,
           "bytes": 6208,
           "note": "base64 节点列表",
-          "checkedAt": "2026-12-05T22:45:46.067Z"
+          "checkedAt": "2026-12-06T13:46:53.431Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/4-20261204.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 108,
+          "latencyMs": 47,
           "bytes": 440,
           "note": "base64 节点列表",
-          "checkedAt": "2026-12-05T22:45:46.145Z"
+          "checkedAt": "2026-12-06T13:46:53.434Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/20261204.json",
           "type": "Sing-Box",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 116,
+          "latencyMs": 34,
           "bytes": 29860,
           "note": "sing-box/JSON 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.165Z"
+          "checkedAt": "2026-12-06T13:46:53.440Z"
         }
       ]
     },
     {
       "url": "https://clash-meta.github.io/free-nodes/free-node-subscribe-links-2026-12-3.htm",
       "title": "12月3日 | Clash Meta每天更新22.9M/S免费节点订阅链接地址 - Clash Meta免费节点订阅站",
-      "scrapedAt": "2026-12-05T22:45:44.297Z",
+      "scrapedAt": "2026-12-06T13:46:53.057Z",
       "subscriptionCount": 6,
       "subscriptions": [
         {
@@ -84,67 +84,67 @@
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 119,
+          "latencyMs": 42,
           "bytes": 155015,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.255Z"
+          "checkedAt": "2026-12-06T13:46:53.448Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/2-20261203.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 413,
+          "latencyMs": 53,
           "bytes": 242589,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.281Z"
+          "checkedAt": "2026-12-06T13:46:53.461Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/3-20261203.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 256,
+          "latencyMs": 43,
           "bytes": 8692,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.323Z"
+          "checkedAt": "2026-12-06T13:46:53.466Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/1-20261203.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 382,
+          "latencyMs": 32,
           "bytes": 101252,
           "note": "base64 节点列表",
-          "checkedAt": "2026-12-05T22:45:46.375Z"
+          "checkedAt": "2026-12-06T13:46:53.474Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/3-20261203.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 96,
+          "latencyMs": 42,
           "bytes": 6208,
           "note": "base64 节点列表",
-          "checkedAt": "2026-12-05T22:45:46.544Z"
+          "checkedAt": "2026-12-06T13:46:53.476Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/20261203.json",
           "type": "Sing-Box",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 102,
+          "latencyMs": 53,
           "bytes": 34910,
           "note": "sing-box/JSON 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.579Z"
+          "checkedAt": "2026-12-06T13:46:53.481Z"
         }
       ]
     },
     {
       "url": "https://clash-meta.github.io/free-nodes/clash-meta-node-github-2026-12-1.htm",
       "title": "12月1日 | Clash Meta每天更新18M/S免费节点订阅链接地址 - Clash Meta免费节点订阅站",
-      "scrapedAt": "2026-12-05T22:45:44.404Z",
+      "scrapedAt": "2026-12-06T13:46:53.106Z",
       "subscriptionCount": 6,
       "subscriptions": [
         {
@@ -152,60 +152,60 @@
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 86,
+          "latencyMs": 41,
           "bytes": 146910,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.640Z"
+          "checkedAt": "2026-12-06T13:46:53.490Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/3-20261201.yaml",
           "type": "Clash",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 111,
+          "latencyMs": 40,
           "bytes": 13452,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.682Z"
+          "checkedAt": "2026-12-06T13:46:53.507Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/0-20261201.txt",
           "type": "V2ray",
           "online": false,
           "httpStatus": 200,
-          "latencyMs": 112,
+          "latencyMs": 28,
           "bytes": 0,
           "note": "内容为空（0 字节）",
-          "checkedAt": "2026-12-05T22:45:46.686Z"
+          "checkedAt": "2026-12-06T13:46:53.510Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/1-20261201.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 114,
+          "latencyMs": 40,
           "bytes": 95440,
           "note": "base64 节点列表",
-          "checkedAt": "2026-12-05T22:45:46.695Z"
+          "checkedAt": "2026-12-06T13:46:53.514Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/2-20261201.txt",
           "type": "V2ray",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 96,
+          "latencyMs": 43,
           "bytes": 123712,
           "note": "base64 节点列表",
-          "checkedAt": "2026-12-05T22:45:46.721Z"
+          "checkedAt": "2026-12-06T13:46:53.518Z"
         },
         {
           "url": "https://clash-meta.github.io/uploads/2026/12/20261201.json",
           "type": "Sing-Box",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 692,
+          "latencyMs": 41,
           "bytes": 31243,
           "note": "sing-box/JSON 配置可用",
-          "checkedAt": "2026-12-05T22:45:46.728Z"
+          "checkedAt": "2026-12-06T13:46:53.531Z"
         }
       ]
     }
@@ -216,7 +216,7 @@
     "online": 16,
     "offline": 2,
     "ratio": 0.889,
-    "avgLatencyMs": 258,
-    "checkedAt": "2026-12-05T22:45:47.780Z"
+    "avgLatencyMs": 43,
+    "checkedAt": "2026-12-06T13:46:53.941Z"
   }
 }
