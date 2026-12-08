@@ -3,12 +3,12 @@
   "siteName": "clashfree",
   "description": "free-nodes/clashfree（每日 clash 订阅文件）",
   "strategy": "repoDaily",
-  "scrapedAt": "2026-12-08T05:15:45.567Z",
+  "scrapedAt": "2026-12-08T05:19:17.509Z",
   "articles": [
     {
       "url": "https://github.com/free-nodes/clashfree",
       "title": "free-nodes/clashfree clash20261208.yml",
-      "scrapedAt": "2026-12-08T05:15:45.727Z",
+      "scrapedAt": "2026-12-08T05:19:17.612Z",
       "subscriptionCount": 1,
       "subscriptions": [
         {
@@ -17,10 +17,10 @@
           "description": "clash20261208.yml（每日更新）",
           "online": true,
           "httpStatus": 200,
-          "latencyMs": 189,
+          "latencyMs": 83,
           "bytes": 637192,
           "note": "Clash 配置可用",
-          "checkedAt": "2026-12-08T05:15:46.446Z"
+          "checkedAt": "2026-12-08T05:19:17.857Z"
         }
       ]
     }
@@ -31,7 +31,7 @@
     "online": 1,
     "offline": 0,
     "ratio": 1,
-    "avgLatencyMs": 189,
-    "checkedAt": "2026-12-08T05:15:47.162Z"
+    "avgLatencyMs": 83,
+    "checkedAt": "2026-12-08T05:19:18.013Z"
   }
 }
