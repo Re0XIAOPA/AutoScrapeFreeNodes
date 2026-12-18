@@ -3,12 +3,12 @@
   "siteName": "airportnode",
   "description": "AirportNode 免费节点（静态订阅文件）",
   "strategy": "static",
-  "scrapedAt": "2026-12-18T10:41:13.503Z",
+  "scrapedAt": "2026-12-18T20:39:47.574Z",
   "articles": [
     {
       "url": "https://www.airportnode.com/",
       "title": "AirportNode 免费节点（静态订阅文件）",
-      "scrapedAt": "2026-12-18T10:41:13.503Z",
+      "scrapedAt": "2026-12-18T20:39:47.574Z",
       "subscriptionCount": 2,
       "subscriptions": [
         {
@@ -20,7 +20,7 @@
           "latencyMs": null,
           "bytes": 0,
           "note": "无法连接（ECONNRESET）",
-          "checkedAt": "2026-12-18T10:41:14.886Z"
+          "checkedAt": "2026-12-18T20:39:48.177Z"
         },
         {
           "url": "https://www.airportnode.com/clash.yaml",
@@ -31,7 +31,7 @@
           "latencyMs": null,
           "bytes": 0,
           "note": "无法连接（ECONNRESET）",
-          "checkedAt": "2026-12-18T10:41:14.914Z"
+          "checkedAt": "2026-12-18T20:39:48.186Z"
         }
       ]
     }
@@ -43,6 +43,6 @@
     "offline": 2,
     "ratio": 0,
     "avgLatencyMs": null,
-    "checkedAt": "2026-12-18T10:41:15.894Z"
+    "checkedAt": "2026-12-18T20:39:48.611Z"
   }
 }
